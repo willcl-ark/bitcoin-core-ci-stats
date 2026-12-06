@@ -1,18 +1,18 @@
 {
-  "generatedFromTasks": 341585,
+  "generatedFromTasks": 341847,
   "totals": {
-    "runs": 13773,
-    "tasks": 341585,
-    "completed": 290196,
-    "failed": 13239,
-    "aborted": 38150,
+    "runs": 13783,
+    "tasks": 341847,
+    "completed": 290446,
+    "failed": 13246,
+    "aborted": 38155,
     "medianQueueDuration": 22,
     "p90QueueDuration": 961,
-    "p99QueueDuration": 13487,
+    "p99QueueDuration": 13484,
     "medianExecutionDuration": 890,
-    "p90ExecutionDuration": 2466,
-    "p99ExecutionDuration": 4715,
-    "wastedRunnerDuration": 28541487
+    "p90ExecutionDuration": 2465,
+    "p99ExecutionDuration": 4713,
+    "wastedRunnerDuration": 28548723
   },
   "series": {
     "daily": [
@@ -6858,18 +6858,18 @@
       },
       {
         "period": "2026-12-06",
-        "runs": 1,
-        "tasks": 26,
-        "completed": 25,
-        "failed": 0,
-        "aborted": 1,
-        "medianQueueDuration": 20,
-        "p90QueueDuration": 30,
-        "p99QueueDuration": 36,
-        "medianExecutionDuration": 416,
-        "p90ExecutionDuration": 1942,
-        "p99ExecutionDuration": 2343,
-        "wastedRunnerDuration": 0
+        "runs": 11,
+        "tasks": 288,
+        "completed": 275,
+        "failed": 7,
+        "aborted": 6,
+        "medianQueueDuration": 19,
+        "p90QueueDuration": 1111,
+        "p99QueueDuration": 7057,
+        "medianExecutionDuration": 716,
+        "p90ExecutionDuration": 2307,
+        "p99ExecutionDuration": 4126,
+        "wastedRunnerDuration": 7236
       }
     ],
     "weekly": [
@@ -7850,18 +7850,18 @@
       },
       {
         "period": "2026-W49",
-        "runs": 244,
-        "tasks": 6312,
-        "completed": 5681,
-        "failed": 214,
-        "aborted": 417,
+        "runs": 254,
+        "tasks": 6574,
+        "completed": 5931,
+        "failed": 221,
+        "aborted": 422,
         "medianQueueDuration": 20,
-        "p90QueueDuration": 123,
-        "p99QueueDuration": 11709,
-        "medianExecutionDuration": 673,
-        "p90ExecutionDuration": 2174,
-        "p99ExecutionDuration": 4263,
-        "wastedRunnerDuration": 317845
+        "p90QueueDuration": 173,
+        "p99QueueDuration": 11698,
+        "medianExecutionDuration": 676,
+        "p90ExecutionDuration": 2178,
+        "p99ExecutionDuration": 4272,
+        "wastedRunnerDuration": 325081
       }
     ],
     "monthly": [
@@ -8092,205 +8092,205 @@
       },
       {
         "period": "2026-12",
-        "runs": 201,
-        "tasks": 5237,
-        "completed": 4793,
-        "failed": 136,
-        "aborted": 308,
+        "runs": 211,
+        "tasks": 5499,
+        "completed": 5043,
+        "failed": 143,
+        "aborted": 313,
         "medianQueueDuration": 20,
-        "p90QueueDuration": 90,
-        "p99QueueDuration": 11747,
-        "medianExecutionDuration": 657,
-        "p90ExecutionDuration": 2199,
+        "p90QueueDuration": 118,
+        "p99QueueDuration": 11712,
+        "medianExecutionDuration": 663,
+        "p90ExecutionDuration": 2208,
         "p99ExecutionDuration": 4341,
-        "wastedRunnerDuration": 189871
+        "wastedRunnerDuration": 197107
       }
     ]
   },
   "jobStats": [
     {
       "name": "previous releases",
-      "runs": 11892,
-      "tasks": 11909,
-      "failures": 678,
-      "failureRate": 5.693173230330003,
-      "averageRuntime": 680.1141993450332
+      "runs": 11902,
+      "tasks": 11919,
+      "failures": 679,
+      "failureRate": 5.696786643174763,
+      "averageRuntime": 679.9369913583354
     },
     {
       "name": "Alpine (musl)",
-      "runs": 11666,
-      "tasks": 11683,
-      "failures": 662,
-      "failureRate": 5.666352820337242,
-      "averageRuntime": 1020.0946674655482
+      "runs": 11676,
+      "tasks": 11693,
+      "failures": 663,
+      "failureRate": 5.670059009663902,
+      "averageRuntime": 1020.1308475156077
     },
     {
       "name": "ASan + LSan + UBSan + integer",
-      "runs": 11877,
-      "tasks": 11894,
+      "runs": 11887,
+      "tasks": 11904,
       "failures": 653,
-      "failureRate": 5.490163107449134,
-      "averageRuntime": 1502.2164116361191
+      "failureRate": 5.485551075268817,
+      "averageRuntime": 1501.638188844086
     },
     {
       "name": "TSan",
-      "runs": 11670,
-      "tasks": 11687,
-      "failures": 648,
-      "failureRate": 5.544622229828014,
-      "averageRuntime": 1132.355180970309
+      "runs": 11680,
+      "tasks": 11697,
+      "failures": 649,
+      "failureRate": 5.548431221680773,
+      "averageRuntime": 1132.5064546464905
     },
     {
       "name": "tidy",
-      "runs": 13531,
-      "tasks": 13548,
+      "runs": 13541,
+      "tasks": 13558,
       "failures": 644,
-      "failureRate": 4.753469146737526,
-      "averageRuntime": 700.4462651313847
+      "failureRate": 4.7499631214043365,
+      "averageRuntime": 700.2488567635345
     },
     {
       "name": "MSan",
-      "runs": 11671,
-      "tasks": 11688,
-      "failures": 615,
-      "failureRate": 5.261806981519507,
-      "averageRuntime": 928.5792265571527
+      "runs": 11681,
+      "tasks": 11698,
+      "failures": 616,
+      "failureRate": 5.265857411523338,
+      "averageRuntime": 928.1990938621987
     },
     {
       "name": "macOS native",
-      "runs": 11786,
-      "tasks": 11804,
+      "runs": 11796,
+      "tasks": 11814,
       "failures": 587,
-      "failureRate": 4.97289054557777,
-      "averageRuntime": 1624.345137241613
+      "failureRate": 4.968681225664466,
+      "averageRuntime": 1624.1543930929406
     },
     {
       "name": "i686, no IPC",
-      "runs": 10507,
-      "tasks": 10524,
+      "runs": 10508,
+      "tasks": 10525,
       "failures": 571,
-      "failureRate": 5.425693652603573,
-      "averageRuntime": 851.9358608893957
+      "failureRate": 5.425178147268409,
+      "averageRuntime": 851.9997149643706
     },
     {
       "name": "test ancestor commits",
-      "runs": 9000,
-      "tasks": 9001,
+      "runs": 9010,
+      "tasks": 9011,
       "failures": 532,
-      "failureRate": 5.910454393956227,
-      "averageRuntime": 908.8286857015887
+      "failureRate": 5.903895239152147,
+      "averageRuntime": 908.4453445788481
     },
     {
       "name": "32 bit ARM",
-      "runs": 11669,
-      "tasks": 11686,
+      "runs": 11679,
+      "tasks": 11696,
       "failures": 522,
-      "failureRate": 4.466883450282389,
-      "averageRuntime": 1199.186719151121
+      "failureRate": 4.463064295485636,
+      "averageRuntime": 1198.6364569083448
     },
     {
       "name": "No wallet",
-      "runs": 11674,
-      "tasks": 11691,
+      "runs": 11684,
+      "tasks": 11701,
       "failures": 515,
-      "failureRate": 4.405097938585237,
-      "averageRuntime": 812.5428962449747
+      "failureRate": 4.401333219382959,
+      "averageRuntime": 812.4103922741646
     },
     {
       "name": "iwyu",
-      "runs": 10739,
-      "tasks": 10749,
+      "runs": 10749,
+      "tasks": 10759,
       "failures": 429,
-      "failureRate": 3.991068936645269,
-      "averageRuntime": 785.8785003256116
+      "failureRate": 3.987359420020448,
+      "averageRuntime": 785.8948787061995
     },
     {
       "name": "macOS native, fuzz",
-      "runs": 12798,
-      "tasks": 12816,
+      "runs": 12808,
+      "tasks": 12826,
       "failures": 397,
-      "failureRate": 3.09769038701623,
-      "averageRuntime": 920.9994538077403
+      "failureRate": 3.0952752222048963,
+      "averageRuntime": 921.5004677997817
     },
     {
       "name": "MSan, fuzz",
-      "runs": 12085,
-      "tasks": 12102,
+      "runs": 12095,
+      "tasks": 12112,
       "failures": 394,
-      "failureRate": 3.255660221451,
-      "averageRuntime": 2648.8391175012393
+      "failureRate": 3.2529722589167767,
+      "averageRuntime": 2648.3252972258915
     },
     {
       "name": "macOS-cross to x86_64",
-      "runs": 12474,
-      "tasks": 12491,
+      "runs": 12484,
+      "tasks": 12501,
       "failures": 387,
-      "failureRate": 3.0982307261228086,
-      "averageRuntime": 416.87727163557764
+      "failureRate": 3.095752339812815,
+      "averageRuntime": 416.90328773698104
     },
     {
       "name": "macOS-cross to arm64",
-      "runs": 12476,
-      "tasks": 12493,
+      "runs": 12486,
+      "tasks": 12503,
       "failures": 383,
-      "failureRate": 3.0657168014087888,
-      "averageRuntime": 412.2571039782278
+      "failureRate": 3.0632648164440535,
+      "averageRuntime": 412.2824122210669
     },
     {
       "name": "fuzzer,address,undefined,integer",
-      "runs": 11504,
-      "tasks": 11519,
+      "runs": 11514,
+      "tasks": 11529,
       "failures": 367,
-      "failureRate": 3.186040454900599,
-      "averageRuntime": 1676.380414966577
+      "failureRate": 3.183276953768757,
+      "averageRuntime": 1677.1657559198543
     },
     {
       "name": "Windows native, VS",
-      "runs": 7973,
-      "tasks": 7974,
+      "runs": 7974,
+      "tasks": 7975,
       "failures": 304,
-      "failureRate": 3.8123902683722095,
-      "averageRuntime": 2897.3759719087034
+      "failureRate": 3.811912225705329,
+      "averageRuntime": 2897.3700313479626
     },
     {
       "name": "FreeBSD Cross",
-      "runs": 7567,
-      "tasks": 7568,
+      "runs": 7577,
+      "tasks": 7578,
       "failures": 250,
-      "failureRate": 3.3033826638477803,
-      "averageRuntime": 453.01902748414375
+      "failureRate": 3.299023489047242,
+      "averageRuntime": 452.9629189759831
     },
     {
       "name": "Windows-cross to x86_64, ucrt",
-      "runs": 8651,
-      "tasks": 8666,
+      "runs": 8652,
+      "tasks": 8667,
       "failures": 239,
-      "failureRate": 2.757904454188784,
-      "averageRuntime": 656.4486498961459
+      "failureRate": 2.75758624668282,
+      "averageRuntime": 656.6344755970924
     },
     {
       "name": "Windows-cross to x86_64, msvcrt",
-      "runs": 8651,
-      "tasks": 8666,
+      "runs": 8652,
+      "tasks": 8667,
       "failures": 235,
-      "failureRate": 2.711747057465959,
-      "averageRuntime": 650.0768520655434
+      "failureRate": 2.7114341756086304,
+      "averageRuntime": 650.268143532941
     },
     {
       "name": "Windows, msvcrt, test cross-built",
-      "runs": 7692,
-      "tasks": 7705,
+      "runs": 7693,
+      "tasks": 7706,
       "failures": 229,
-      "failureRate": 2.972096041531473,
-      "averageRuntime": 1349.1436729396496
+      "failureRate": 2.9717103555670907,
+      "averageRuntime": 1349.1398909940306
     },
     {
       "name": "Windows, ucrt, test cross-built",
-      "runs": 7692,
-      "tasks": 7705,
+      "runs": 7693,
+      "tasks": 7706,
       "failures": 227,
-      "failureRate": 2.946138870863076,
-      "averageRuntime": 1349.2097339390007
+      "failureRate": 2.9457565533350634,
+      "averageRuntime": 1349.2024396574097
     },
     {
       "name": "Windows native, VS 2022",
@@ -8302,27 +8302,27 @@
     },
     {
       "name": "Windows native, fuzz, VS",
-      "runs": 7973,
-      "tasks": 7974,
+      "runs": 7974,
+      "tasks": 7975,
       "failures": 197,
-      "failureRate": 2.470529219964886,
-      "averageRuntime": 2705.1942563330826
+      "failureRate": 2.470219435736677,
+      "averageRuntime": 2705.443134796238
     },
     {
       "name": "NetBSD Cross",
-      "runs": 4733,
-      "tasks": 4734,
+      "runs": 4743,
+      "tasks": 4744,
       "failures": 183,
-      "failureRate": 3.865652724968314,
-      "averageRuntime": 236.223700887199
+      "failureRate": 3.857504215851602,
+      "averageRuntime": 236.09232715008432
     },
     {
       "name": "OpenBSD Cross",
-      "runs": 5011,
-      "tasks": 5012,
+      "runs": 5021,
+      "tasks": 5022,
       "failures": 167,
-      "failureRate": 3.3320031923383877,
-      "averageRuntime": 272.1913407821229
+      "failureRate": 3.32536837913182,
+      "averageRuntime": 271.9380724810832
     },
     {
       "name": "Windows native, fuzz, VS 2022",
@@ -8334,11 +8334,11 @@
     },
     {
       "name": "Windows, test cross-built",
-      "runs": 4658,
-      "tasks": 4660,
-      "failures": 138,
-      "failureRate": 2.96137339055794,
-      "averageRuntime": 1145.4757510729614
+      "runs": 4667,
+      "tasks": 4669,
+      "failures": 139,
+      "failureRate": 2.9770828871278647,
+      "averageRuntime": 1145.4666952238167
     },
     {
       "name": "Valgrind, fuzz",
@@ -8414,11 +8414,11 @@
     },
     {
       "name": "Windows-cross to x86_64",
-      "runs": 2925,
-      "tasks": 2927,
+      "runs": 2934,
+      "tasks": 2936,
       "failures": 74,
-      "failureRate": 2.5281858558250767,
-      "averageRuntime": 630.3013324222753
+      "failureRate": 2.5204359673024523,
+      "averageRuntime": 629.4642370572207
     },
     {
       "name": "test max 6 ancestor commits",
@@ -8437,20 +8437,20 @@
       "averageRuntime": 1179.56586169045
     },
     {
+      "name": "Windows native, clang-cl",
+      "runs": 1207,
+      "tasks": 1207,
+      "failures": 60,
+      "failureRate": 4.971002485501243,
+      "averageRuntime": 1996.0513670256835
+    },
+    {
       "name": "macOS native, no depends, sqlite only, gui",
       "runs": 1009,
       "tasks": 1009,
       "failures": 60,
       "failureRate": 5.946481665014867,
       "averageRuntime": 1789.1318136769078
-    },
-    {
-      "name": "Windows native, clang-cl",
-      "runs": 1198,
-      "tasks": 1198,
-      "failures": 59,
-      "failureRate": 4.924874791318865,
-      "averageRuntime": 1995.238731218698
     },
     {
       "name": "CentOS, depends, gui",
@@ -8462,11 +8462,11 @@
     },
     {
       "name": "riscv32 bare metal, static libbitcoin_consensus",
-      "runs": 4858,
-      "tasks": 4859,
+      "runs": 4868,
+      "tasks": 4869,
       "failures": 50,
-      "failureRate": 1.0290183165260343,
-      "averageRuntime": 122.34986622761885
+      "failureRate": 1.0269049086054631,
+      "averageRuntime": 122.48346683097145
     },
     {
       "name": "Linux->Windows cross, no tests",
@@ -8477,20 +8477,20 @@
       "averageRuntime": 725.2767653758542
     },
     {
-      "name": "Windows native, fuzz, clang-cl",
-      "runs": 1185,
-      "tasks": 1185,
-      "failures": 45,
-      "failureRate": 3.7974683544303796,
-      "averageRuntime": 2942.623628691983
+      "name": "i686",
+      "runs": 1170,
+      "tasks": 1170,
+      "failures": 46,
+      "failureRate": 3.9316239316239314,
+      "averageRuntime": 712.1735042735042
     },
     {
-      "name": "i686",
-      "runs": 1161,
-      "tasks": 1161,
+      "name": "Windows native, fuzz, clang-cl",
+      "runs": 1194,
+      "tasks": 1194,
       "failures": 45,
-      "failureRate": 3.875968992248062,
-      "averageRuntime": 712.5366063738156
+      "failureRate": 3.7688442211055277,
+      "averageRuntime": 2945.932998324958
     },
     {
       "name": "Alpine (musl), depends, gui",
@@ -8518,11 +8518,11 @@
     },
     {
       "name": "[meta] record frozen commit",
-      "runs": 10958,
-      "tasks": 10969,
+      "runs": 10968,
+      "tasks": 10979,
       "failures": 30,
-      "failureRate": 0.2734980399307138,
-      "averageRuntime": 13.916947761874374
+      "failureRate": 0.2732489297750251,
+      "averageRuntime": 13.91401767009746
     },
     {
       "name": "macOS 14 native, arm64, fuzz",
@@ -9400,53 +9400,53 @@
   "topJobsByTasks": [
     {
       "name": "tidy",
-      "count": 13548
+      "count": 13558
     },
     {
       "name": "macOS native, fuzz",
-      "count": 12816
+      "count": 12826
     },
     {
       "name": "macOS-cross to arm64",
-      "count": 12493
+      "count": 12503
     },
     {
       "name": "macOS-cross to x86_64",
-      "count": 12491
+      "count": 12501
     },
     {
       "name": "MSan, fuzz",
-      "count": 12102
+      "count": 12112
     },
     {
       "name": "previous releases",
-      "count": 11909
+      "count": 11919
     },
     {
       "name": "ASan + LSan + UBSan + integer",
-      "count": 11894
+      "count": 11904
     },
     {
       "name": "macOS native",
-      "count": 11804
+      "count": 11814
     },
     {
       "name": "No wallet",
-      "count": 11691
+      "count": 11701
     },
     {
       "name": "MSan",
-      "count": 11688
+      "count": 11698
     }
   ],
   "topJobsByFailures": [
     {
       "name": "previous releases",
-      "count": 678
+      "count": 679
     },
     {
       "name": "Alpine (musl)",
-      "count": 662
+      "count": 663
     },
     {
       "name": "ASan + LSan + UBSan + integer",
@@ -9454,7 +9454,7 @@
     },
     {
       "name": "TSan",
-      "count": 648
+      "count": 649
     },
     {
       "name": "tidy",
@@ -9462,7 +9462,7 @@
     },
     {
       "name": "MSan",
-      "count": 615
+      "count": 616
     },
     {
       "name": "macOS native",
@@ -9489,8 +9489,8 @@
     },
     {
       "name": "Windows native, fuzz, clang-cl",
-      "medianDuration": 3313,
-      "samples": 1185
+      "medianDuration": 3309,
+      "samples": 1194
     },
     {
       "name": "Valgrind, fuzz",
@@ -9500,17 +9500,17 @@
     {
       "name": "MSan, fuzz",
       "medianDuration": 2871,
-      "samples": 12102
+      "samples": 12112
     },
     {
       "name": "Windows native, VS",
       "medianDuration": 2852,
-      "samples": 7974
+      "samples": 7975
     },
     {
       "name": "Windows native, fuzz, VS",
       "medianDuration": 2815,
-      "samples": 7974
+      "samples": 7975
     },
     {
       "name": "Windows native, VS 2022",
@@ -9536,8 +9536,8 @@
   "topBranches": [
     {
       "name": "master",
-      "count": 41008,
-      "duration": 50576235
+      "count": 41034,
+      "duration": 50598312
     },
     {
       "name": "threaded-inputs",
@@ -9586,9 +9586,9 @@
     }
   ],
   "branchSummary": {
-    "averageCount": 131.17703533026113,
+    "averageCount": 131.0763036809816,
     "medianCount": 56,
-    "averageDuration": 144513.2430875576,
-    "medianDuration": 63348
+    "averageDuration": 144387.65682515336,
+    "medianDuration": 63309
   }
 }
